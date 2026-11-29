@@ -3,7 +3,7 @@
 Automatisation Ansible du cycle de vie des VM sur les 3 noeuds (hci-node1/2/3).
 A lancer depuis **hci-node1** (noeud de controle).
 
-## Prerequis (une seule fois, sur hci-node1)
+## Prerequis 
     sudo apt install -y ansible
     # hci-node1 doit pouvoir se connecter en SSH a lui-meme et aux autres sans mot de passe :
     ssh-copy-id -o StrictHostKeyChecking=accept-new esgi@hci-node1
