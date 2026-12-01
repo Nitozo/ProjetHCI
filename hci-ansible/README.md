@@ -31,6 +31,3 @@ Sans `--node`, `create` place la VM sur le noeud qui porte le moins de VM en mar
 - Migration : `virsh migrate --live --persistent --undefinesource` via qemu+ssh ; pas de copie de disque (Ceph partage).
 - Les parametres par defaut sont dans `inventory/group_vars/all.yml`.
 
-## Tests sans cluster
-    ANSIBLE_PLAYBOOK=ansible-playbook bash tests/run_tests.sh
-Utilise des faux `virsh`/`rbd`/`qemu-img` (tests/mock) : 45 verifications (creation, placement, migration, erreurs, suppression).
